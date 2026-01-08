@@ -1,0 +1,28 @@
+/* ===== Global ===== */
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* Hero Section */
+.hero {
+  background: url('../images/hero-bg.jpg') center/cover no-repeat;
+}
+
+/* Featured Categories */
+.categories .card {
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+.categories .card:hover {
+  transform: translateY(-5px);
+}
+
+/* Company Logos */
+.company-logo {
+  width: 120px;
+  opacity: 0.9;
+  transition: opacity 0.3s ease;
+}
+.company-logo:hover {
+  opacity: 1;
+}
